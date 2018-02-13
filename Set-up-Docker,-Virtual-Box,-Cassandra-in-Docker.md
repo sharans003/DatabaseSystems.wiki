@@ -16,35 +16,35 @@ https://hub.docker.com/_/cassandra/
 
 
 ```
-    1  sudo apt-get remove docker docker-engine docker.io
-    2  sudo apt-get update
-    3  sudo apt-get install     apt-transport-https     ca-certificates     curl     software-properties-common
-    4  curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
-    5  sudo apt-key fingerprint 0EBFCD88
-    6  sudo add-apt-repository    "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
-    7     $(lsb_release -cs) \
-    8     stable"
-    9  sudo apt-get update
-   10  sudo apt-get install docker-ce
-   11  apt-cache madison docker-ce
-   12  pt-cache madison docker-ce
-   13  docker-ce | 17.12.0~ce-0~ubuntu | https://download.docker.com/linux/ubuntu xenial/stable amd64 Packages
-   14  apt-cache madison docker-ce
-   15  sudo apt-get install docker-ce=<VERSION>
-   16  sudo apt-get install docker-ce
-   17  sudo docker run hello-world
-   18  sudo groupadd docker
-   19  sudo usermod -aG docker $USER
-   20  docker run hello-world
-   21  sudo docker run hello-world
-   22  sudo chown "$USER":"$USER" /home/"$USER"/.docker -R
-   24  docker
-   25  docker ps
-   26  sudo docker ps
-   27  docker ps
-   30  docker run --name sharan-cass -d cassandra:2.1
-   39  docker exec -it  my-cassandra  bash
+sudo apt-get remove docker docker-engine docker.io
+sudo apt-get update
+sudo apt-get install     apt-transport-https     ca-certificates     curl     software-properties-common
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+sudo apt-key fingerprint 0EBFCD88
 
+sudo add-apt-repository    "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
+$(lsb_release -cs) \
+stable"
+
+sudo apt-get update
+sudo apt-get install docker-ce
+apt-cache madison docker-ce
+pt-cache madison docker-ce
+docker-ce | 17.12.0~ce-0~ubuntu | https://download.docker.com/linux/ubuntu xenial/stable amd64 Packages
+apt-cache madison docker-ce
+sudo apt-get install docker-ce=<VERSION>
+sudo apt-get install docker-ce
+sudo docker run hello-world
+sudo groupadd docker
+sudo usermod -aG docker $USER
+docker run hello-world
+sudo docker run hello-world
+sudo chown "$USER":"$USER" /home/"$USER"/.docker -R
+docker
+sudo docker ps
+docker ps
+docker run --name sharan-cass -d cassandra:2.1
+docker exec -it  sharan-cass  bash
 ```
 
 ## Step 3: 
