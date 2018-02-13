@@ -53,3 +53,5 @@ https://hub.docker.com/_/cassandra/
 
 ```
 
+## Step 3: 
+- cqlsh
