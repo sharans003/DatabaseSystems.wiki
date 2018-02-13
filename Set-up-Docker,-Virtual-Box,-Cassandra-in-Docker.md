@@ -1,3 +1,14 @@
+We'll be using Cassandra 2.1 and Ubuntu 16.04
+
+## Step 0:  Setting up VirtualBox.
+https://www.youtube.com/watch?v=lEvM-No4eQo
+
+Also, to enable universal Copy Paste, Universal Drag n drop do the following:
+1. Devices -> Insert Guest Additions CD image (Keep saying YES or OK, let it do its thing)
+2. Devices -> Shared Clipboard -> Bidriectional
+3. Devices -> Drag and Drop -> Bidriectional 
+
+
 ## Step 1 : Installing Docker
 https://docs.docker.com/install/linux/docker-ce/ubuntu/
 
