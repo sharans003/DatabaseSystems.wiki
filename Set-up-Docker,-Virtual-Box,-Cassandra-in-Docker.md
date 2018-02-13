@@ -38,17 +38,11 @@ https://hub.docker.com/_/cassandra/
    20  docker run hello-world
    21  sudo docker run hello-world
    22  sudo chown "$USER":"$USER" /home/"$USER"/.docker -R
-   23  sudo chown "$USER":"$USER" /ho
    24  docker
    25  docker ps
    26  sudo docker ps
    27  docker ps
-   31  sudo docker run --name sharan_cass some-cassandra -d cassandra:2.1
-   32  docker run --name some-app --link some-cassandra:cassandra -d app-that-uses-cassandra
-   33  docker run --name sharan-app --link some-cassandra:cassandra -d app-that-uses-cassandra
-   34  sudo docker run --name sharan-app --link some-cassandra:cassandra -d app-that-uses-cassandra
-   35  docker run --name my-cassandra -d cassandra:2.1
-   36  docker container ps
+   30  docker run --name sharan-cass -d cassandra:2.1
    39  docker exec -it  my-cassandra  bash
 
 ```
