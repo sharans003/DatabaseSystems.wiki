@@ -62,6 +62,7 @@ docker exec -it  sharan-cass  bash
 docker ps
 docker ls
 docker exec -it <container-name> bash
+docker run --name cass1 -d cassandra:2.1
 ```
 
 ## Step 3: Just to check if Casandra is working in the docker container, execute the below
