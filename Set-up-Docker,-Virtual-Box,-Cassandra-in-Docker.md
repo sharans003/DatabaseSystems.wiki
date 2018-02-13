@@ -43,17 +43,12 @@ https://hub.docker.com/_/cassandra/
    25  docker ps
    26  sudo docker ps
    27  docker ps
-   28  docker run --name some-cassandra -d cassandra:tag
-   29  docker run --sharan_cass some-cassandra -d cassandra:2.1
-   30  docker run --name sharan_cass some-cassandra -d cassandra:2.1
    31  sudo docker run --name sharan_cass some-cassandra -d cassandra:2.1
    32  docker run --name some-app --link some-cassandra:cassandra -d app-that-uses-cassandra
    33  docker run --name sharan-app --link some-cassandra:cassandra -d app-that-uses-cassandra
    34  sudo docker run --name sharan-app --link some-cassandra:cassandra -d app-that-uses-cassandra
    35  docker run --name my-cassandra -d cassandra:2.1
    36  docker container ps
-   37  docker container ls
-   38  docker exec -it  my-cassandra 
    39  docker exec -it  my-cassandra  bash
 
 ```
