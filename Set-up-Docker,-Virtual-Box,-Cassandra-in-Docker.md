@@ -75,7 +75,20 @@ https://github.com/abh1nav/docker-cassandra
 - Skip everything till "Manual Mode"
 ```
 docker pull abh1nav/cassandra:latest
-docker run -d --name opscenter abh1nav/opscenter:latest
+
+Create a new container using opscenter
+docker run -d --name opscenter -p 8888:8888 -p 61620:61620 abh1nav/opscenter:latest
+
+Install datastax agent on every node:
+https://docs.datastax.com/en/archived/opscenter/5.2/opsc/install/opscManualInstallAgentPkgDeb.html
+
+Pre-requisite to install agents:
+
+apt-get update && apt-get install sudo
+sudo apt-get install curl
+
+
+
 ```
 
 
