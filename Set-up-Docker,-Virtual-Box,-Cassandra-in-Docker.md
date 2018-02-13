@@ -71,3 +71,12 @@ To exit docker, type exit again
 
 ## Step 4: Setting up DockerOps center
 https://github.com/abh1nav/docker-cassandra
+
+- Skip everything till "Manual Mode"
+```
+docker pull abh1nav/cassandra:latest
+docker run -d --name opscenter abh1nav/opscenter:latest
+```
+
+
+
