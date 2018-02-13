@@ -64,5 +64,10 @@ docker ls
 docker exec -it <container-name> bash
 ```
 
-## Step 3: 
+## Step 3: Just to check if Casandra is working in the docker container, execute the below
 - cqlsh
+- exit 
+To exit docker, type exit again
+
+## Step 4: Setting up DockerOps center
+https://github.com/abh1nav/docker-cassandra
