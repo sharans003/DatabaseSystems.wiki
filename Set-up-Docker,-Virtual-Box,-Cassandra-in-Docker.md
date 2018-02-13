@@ -25,7 +25,7 @@ https://hub.docker.com/_/cassandra/
 
 - sudo docker run --name sharan_cass --link some-cassandra:cassandra -d cassandra:2.1
 
-
+### Here is a snapshot of my terminal.
 ```
 sudo apt-get remove docker docker-engine docker.io
 sudo apt-get update
@@ -56,6 +56,12 @@ sudo docker ps
 docker ps
 docker run --name sharan-cass -d cassandra:2.1
 docker exec -it  sharan-cass  bash
+```
+### Some quick docker commands that we need:
+```
+docker ps
+docker ls
+docker exec -it <container-name> bash
 ```
 
 ## Step 3: 
