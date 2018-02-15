@@ -105,3 +105,13 @@ Fields to be changed
 ```
 OPS_IP=$(docker inspect -f '{{ .NetworkSettings.IPAddress }}' opscenter)
 ```
+
+# Optional Step: Installing Kitematic
+1. Go here: https://github.com/docker/kitematic/releases
+2. Download the .deb
+3. Install it.
+4. If that does not work try
+```
+sudo apt-get install kitematic
+```
+5. Sometimes it might not show up as a logo. So in that case go to terminal and type kitemetic.
