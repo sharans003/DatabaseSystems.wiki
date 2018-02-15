@@ -82,14 +82,20 @@ docker run -d --name opscenter -p 8888:8888 -p 61620:61620 abh1nav/opscenter:lat
 
 Install datastax agent on every node:
 https://docs.datastax.com/en/archived/opscenter/5.2/opsc/install/opscManualInstallAgentPkgDeb.html
-
+Note: Skip the step of setting ssl
 Pre-requisite to install agents:
 
 apt-get update && apt-get install sudo
 sudo apt-get install curl
 
-Changing configuration of address.yaml in all the nodes
+Changing configuration of address.yaml in all the cassandra nodes that are part of a single cluster
 
+Fields to be changed
+--rpc_address- change from 0.0.0.0 to node ip address
+--seed_ip- currently it will have ip of just the current node, add ip of all the other nodes in the cluster.
+1. ssh into node:  docker exec -it NODENAME bash
+2. Go to cd /exe/cassandra
+3. Modify cassandra.yaml file
 
 ```
 
