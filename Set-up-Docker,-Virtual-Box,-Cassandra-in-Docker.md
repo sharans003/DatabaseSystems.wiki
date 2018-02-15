@@ -100,4 +100,5 @@ Fields to be changed
 ```
 
 
-
+# Quick commands:
+1. Getting IP address: OPS_IP=$(docker inspect -f '{{ .NetworkSettings.IPAddress }}' opscenter)
