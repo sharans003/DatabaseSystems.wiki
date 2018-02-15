@@ -94,7 +94,7 @@ Fields to be changed
 --rpc_address- change from 0.0.0.0 to node ip address
 --seed_ip- currently it will have ip of just the current node, add ip of all the other nodes in the cluster.
 1. ssh into node:  docker exec -it NODENAME bash
-2. Go to cd /exe/cassandra
+2. Go to cd /etc/cassandra
 3. Modify cassandra.yaml file
 
 ```
