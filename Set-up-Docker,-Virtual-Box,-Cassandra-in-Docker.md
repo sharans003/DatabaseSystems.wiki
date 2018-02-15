@@ -88,6 +88,7 @@ Pre-requisite to install agents:
 apt-get update && apt-get install sudo
 sudo apt-get install curl
 
+Changing configuration of address.yaml in all the nodes
 
 
 ```
