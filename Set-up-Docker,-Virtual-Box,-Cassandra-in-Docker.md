@@ -80,14 +80,6 @@ docker pull abh1nav/cassandra:latest
 Create a new container using opscenter
 docker run -d --name opscenter -p 8888:8888 -p 61620:61620 abh1nav/opscenter:latest
 
-Install datastax agent on every node:
-https://docs.datastax.com/en/archived/opscenter/5.2/opsc/install/opscManualInstallAgentPkgDeb.html
-Note: Skip the step of setting ssl
-Pre-requisite to install agents:
-
-apt-get update && apt-get install sudo
-sudo apt-get install curl
-
 Changing configuration of address.yaml in all the cassandra nodes that are part of a single cluster
 
 Fields to be changed
@@ -96,6 +88,24 @@ Fields to be changed
 1. ssh into node:  docker exec -it NODENAME bash
 2. Go to cd /etc/cassandra
 3. Modify cassandra.yaml file
+
+
+Install datastax agent on every node:
+https://docs.datastax.com/en/archived/opscenter/5.1/opsc/install/opsc-agentInstallManual_t.html
+Steps to be followed:
+1. GO to cd /home
+2. Run following command
+curl -L http://downloads.datastax.com/community/datastax-agent-5.1.0.tar.gz | tar xz
+3. cd datastax-agent-version
+4. echo "stomp_interface: <<OPS_CENTER_IP>>" >> ./conf/address.yaml
+5.bin/datastax-agent
+
+Go to a directory
+Pre-requisite to install agents:
+
+apt-get update && apt-get install sudo
+sudo apt-get install curl
+
 
 ```
 
