@@ -131,3 +131,4 @@ sudo apt-get install kitematic
 ## Imp Links
 
 https://askubuntu.com/questions/429306/ntpdate-no-server-suitable-for-synchronization-found
+https://github.com/cturra/docker-ntp
