@@ -125,3 +125,9 @@ OPS_IP=$(docker inspect -f '{{ .NetworkSettings.IPAddress }}' opscenter)
 sudo apt-get install kitematic
 ```
 5. Sometimes it might not show up as a logo. So in that case go to terminal and type kitemetic.
+
+
+
+## Imp Links
+
+https://askubuntu.com/questions/429306/ntpdate-no-server-suitable-for-synchronization-found
