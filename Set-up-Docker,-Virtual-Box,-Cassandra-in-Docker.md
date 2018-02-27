@@ -134,11 +134,11 @@ sudo apt-get install kitematic
 5. Setup ip  address of ntp server node in  /etc/ntpd.conf file on all the nodes.
 -- $pool.ntp.org maps to about 1000 low-stratum NTP servers.  Your server will
    $pick a different set every time it starts up.  Please consider joining the
-   $pool: <http://www.pool.ntp.org/join.html>
+   $pool: <http://www.pool.ntp.org/join.html>.
    server 172.17.0.4 iburst
 6. Restart ntp server on all the nodes using : /etc/init.d/ntp restart
 7. Try pinging ntp server from all the nodes and check on ntp server node if we are able to receive the ping.
-   To ping : ping 172.17.0.4
+   To ping : ping 172.17.0.4  .
    To check if node is receiving ping: tcpdump ip proto \\icmp
 
 ## Imp Links
