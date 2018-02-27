@@ -127,7 +127,7 @@ sudo apt-get install kitematic
 5. Sometimes it might not show up as a logo. So in that case go to terminal and type kitemetic.
 
 ## Step 5:
-1. Start new cassandra node which we will use as NTP Server.
+1. Start new cassandra node which will be used as NTP Server.
 2. Make sure there are few  ntp servers in /etc/ntpd.conf file.
 3. Start few nodes in a cluster.
 4. Install ntp on all nodes ( If you are using docker cassandra iamge, ntp should be pre installed).
