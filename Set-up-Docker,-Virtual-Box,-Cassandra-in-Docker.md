@@ -126,7 +126,22 @@ sudo apt-get install kitematic
 ```
 5. Sometimes it might not show up as a logo. So in that case go to terminal and type kitemetic.
 
+## Step 5:
+1.Start new cassandra node which we will use as NTP Server.
+2.Make sure there are few  ntp servers in /etc/ntpd.conf file.
+3.Start few nodes in a cluster.
+4. Install ntp on all nodes ( If you are using docker cassandra iamge, ntp should be pre installed).
+5. Setup ip  address of ntp server node in  /etc/ntpd.conf file on all the nodes.
+-- # pool.ntp.org maps to about 1000 low-stratum NTP servers.  Your server will
+   # pick a different set every time it starts up.  Please consider joining the
+   # pool: <http://www.pool.ntp.org/join.html>
+   server 172.17.0.4 iburst
 
+
+6. Restart ntp server on all the nodes using : /etc/init.d/ntp restart
+7. Try pinging ntp server from all the nodes and check on ntp server node if we are able to receive the ping.
+   To ping : ping 172.17.0.4
+   To check if node is receiving ping: tcpdump ip proto \\icmp
 
 ## Imp Links
 
