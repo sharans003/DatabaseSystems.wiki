@@ -145,3 +145,25 @@ sudo apt-get install kitematic
 
 https://askubuntu.com/questions/429306/ntpdate-no-server-suitable-for-synchronization-found
 https://github.com/cturra/docker-ntp
+
+
+
+### Topology 2:
+- We are going to have 3 VMS.
+- VM 1 is going to have the NTP server
+- VM 2 is going to have the 1st Cassandra node
+- VM 3 is going to have the 2nd Cassandra node
+
+#### Setting broadcast IP:
+- In the first cassandra node, set the broadcast IP.
+```
+docker run --name <container_name> -d -e CASSANDRA_BROADCAST_ADDRESS=192.168.89.4 -p 9044:9044  cassandra:2.1 docker container start <same_container_name> docker exec -it <same_container_name> bash
+```
+- The broadcast IP is going to tell the other nodes in cassandra which IP to listen to.
+- In a way it is the "central" link for the rest of the cluster
+
+#### Setting up the Seed IP:
+- The Seed IP is going to be set in the Cassandra node that is not the broadcast IP.
+```
+docker run --name <container_name> -d cassandra:2.1 -e CASSANDRA_SEEDS=<broadcast_ip_that we set in node 1>
+```
