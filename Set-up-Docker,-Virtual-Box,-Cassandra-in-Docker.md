@@ -156,6 +156,7 @@ https://github.com/cturra/docker-ntp
 
 #### Setting broadcast IP:
 - In the first cassandra node, set the broadcast IP.
+- Do IFCONFIG in the cassandra node and get the IP.
 ```
 docker run --name <container_name> -d -e CASSANDRA_BROADCAST_ADDRESS=192.168.89.4 -p 9044:9044  cassandra:2.1 docker container start <same_container_name> docker exec -it <same_container_name> bash
 ```
