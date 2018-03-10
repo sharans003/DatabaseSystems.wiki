@@ -180,6 +180,16 @@ docker run --name <container_name> -d cassandra:2.1 -e CASSANDRA_SEEDS=<broadcas
 
 #### Second step: create a single node with just the broadcast address:
 ```
-docker run 
+docker run --name <name> -d -e CASSANDRA_BROADCAST_ADDRESS=<ip of this vm> -p 7000:7000 cassandra 2.1
 ```
+#### Third step: in the other VM
+```
+docker run --name <name> -d -e CASSANDRA_BROADCAST_ADDRESS=<ip of this vm> CASSANDRA_SEEDS=<broadcast mentioned in the first vm i.e. the first vm's IP address>-p 7000:7000 cassandra 2.1 
+```
+
+#### Fourth step:
+```
+nodetool status
+```
+
 
