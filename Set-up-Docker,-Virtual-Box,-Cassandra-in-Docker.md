@@ -166,5 +166,11 @@ docker run --name <container_name> -d -e CASSANDRA_BROADCAST_ADDRESS=192.168.89.
 #### Setting up the Seed IP:
 - The Seed IP is going to be set in the Cassandra node that is not the broadcast IP.
 ```
+docker run --name <container_name> -d -e CASSANDRA_SEEDS=<broadcast_ip_that we set in node 1>
+```
+
+```
 docker run --name <container_name> -d cassandra:2.1 -e CASSANDRA_SEEDS=<broadcast_ip_that we set in node 1>
 ```
+
+
