@@ -174,3 +174,12 @@ docker run --name <container_name> -d cassandra:2.1 -e CASSANDRA_SEEDS=<broadcas
 ```
 
 
+### Step : Connect Cassandra cluster across 2 machines, across 2 VMS
+#### First step: Make sure both the VMS are on the same NAT
+- https://www.youtube.com/watch?v=8V4Ez4NUHAk
+
+#### Second step: create a single node with just the broadcast address:
+```
+docker run 
+```
+
