@@ -184,7 +184,7 @@ docker run --name <name> -d -e CASSANDRA_BROADCAST_ADDRESS=<ip of this vm> -p 70
 ```
 #### Third step: in the other VM
 ```
-docker run --name <name> -d -e CASSANDRA_BROADCAST_ADDRESS=<ip of this vm> CASSANDRA_SEEDS=<broadcast mentioned in the first vm i.e. the first vm's IP address>-p 7000:7000 cassandra 2.1 
+docker run --name <name> -d -e CASSANDRA_BROADCAST_ADDRESS=<ip of this vm> -e CASSANDRA_SEEDS=<broadcast mentioned in the first vm i.e. the first vm's IP address>-p 7000:7000 cassandra 2.1 
 ```
 
 #### Fourth step:
