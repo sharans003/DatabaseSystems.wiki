@@ -222,13 +222,16 @@ Server
 In the yaml file
 do not change the server file at all
 
+Client1
+------
 Go to client1:
 broadcast IP: 10.0.0.2
 RPC IP: 10.0.0.2
 Listen IP: 10.0.0.2
 SeedIP: 10.0.0.2
 
-
+Client2
+------
 Go to client2:
 broadcast IP: 10.0.0.3
 RPC IP: 10.0.0.3
