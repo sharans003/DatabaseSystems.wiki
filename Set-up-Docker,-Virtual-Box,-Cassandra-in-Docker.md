@@ -193,3 +193,56 @@ nodetool status
 ```
 
 
+
+### Working Second Topology:
+- Setup NTP
+- Say server ip is 10.10.0.1.
+- 1 Node is connected to server (0.debian.pool.ntp.org). Where ever we have pool, replace by server. Remove pool0,pool1 etc. Have just 1 line. 
+- Also in fall back make it 127.0.0.1
+- Now in the clients, make the server IP point to 10.10.0.1, and remove the rest. Make the fall back 127.0.0.1
+- Now restart the server on all.
+- Then check if the nodes have synced. 
+- If they have, move on with life.
+
+- Next Install Java. Make sure it is Java 1.8
+- java -version should do it
+- If its not 1.8 find out how to set it to that.
+
+- Now install cassandra from the documentation.
+- Check java version. It has to be 1.8, without that it wont work
+- Run cassandra.
+
+Multi node cassandra:
+Server: 10.0.0.1
+Client1: 10.0.0.2
+Client2: 10.0.0.3
+
+Server
+------
+In the yaml file
+do not change the server file at all
+
+Go to client1:
+broadcast IP: 10.0.0.2
+RPC IP: 10.0.0.2
+Listen IP: 10.0.0.2
+SeedIP: 10.0.0.2
+
+
+Go to client2:
+broadcast IP: 10.0.0.3
+RPC IP: 10.0.0.3
+Listen IP: 10.0.0.3
+SeedIP: 10.0.0.2, 10.0.0.3
+
+Try the cassandra stress:
+
+```
+cassandra-stress write n=50000 -rate threads=40 -node d0.cass.org
+```
+
+
+
+
+
+
